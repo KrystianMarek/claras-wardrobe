@@ -1,0 +1,490 @@
+# Project Rules for AI Assistant
+
+## Documentation Structure
+
+Every project **MUST** include the following documentation directory structure under `doc/`:
+
+```
+doc/
+├── architecture/    # System design and technical architecture
+├── decisions/       # Architecture Decision Records (ADR)
+├── development/     # Developer guides, setup, progress tracking
+├── guidance/        # Expert consultations and technical guidance
+├── ToDo/            # Implementation tasks and roadmap items
+└── vision/          # Product ideas, future concepts, innovation
+```
+
+### Directory Verification
+
+Before starting work on any project:
+1. Verify all required documentation directories exist
+2. Create missing directories with appropriate README files
+3. Follow the README templates below for consistency
+
+---
+
+## Directory Purposes and README Templates
+
+### 1. `doc/architecture/` - System Architecture
+
+**Purpose:** Contains comprehensive technical architecture documentation including system design, service definitions, data models, deployment topology, and integration patterns.
+
+**README Template:**
+```markdown
+# System Architecture
+
+## Overview
+
+Brief description of the system and its purpose.
+
+## Architecture Principles
+
+- List core design principles (e.g., DDD, microservices, API-first)
+- Technology stack decisions
+- Communication patterns
+
+## System Components
+
+### Backend Services
+- Service inventory with descriptions
+
+### Frontend Applications
+- Application inventory with descriptions
+
+### Shared Components
+- Libraries, contracts, utilities
+
+## Data Architecture
+
+- Database technologies and their purposes
+- Event streaming / messaging
+
+## Security Architecture
+
+- Authentication / authorization approach
+- Data security measures
+
+## Deployment Architecture
+
+- Container strategy
+- Orchestration approach
+- Infrastructure overview
+
+## Related Documentation
+
+- Links to detailed service docs
+- Links to API documentation
+- Links to deployment guides
+```
+
+---
+
+### 2. `doc/decisions/` - Architecture Decision Records
+
+**Purpose:** Tracks significant architectural decisions using the ADR format. Ensures decisions are documented with context, rationale, and consequences for team alignment and historical reference.
+
+**README Template:**
+```markdown
+# Architecture Decision Records (ADR)
+
+This directory contains Architecture Decision Records for the project.
+
+## What is an ADR?
+
+An Architecture Decision Record documents an important architectural decision made along with its context and consequences. ADRs help teams:
+
+- Track the evolution of the system architecture
+- Understand why decisions were made
+- Onboard new team members
+- Avoid revisiting settled debates
+
+Reference: [ADR GitHub - Joel Parker Henderson](https://github.com/joelparkerhenderson/architecture-decision-record)
+
+---
+
+## When to Create an ADR
+
+| Situation | ADR Required |
+|-----------|--------------|
+| Change to service boundaries | ✅ Yes |
+| New technology/framework selection | ✅ Yes |
+| Deviation from documented architecture | ✅ Yes |
+| Change to API contracts | ✅ Yes |
+| Change to data ownership | ✅ Yes |
+| Security architecture changes | ✅ Yes |
+| Performance trade-offs | ✅ Yes |
+| Bug fixes | ❌ No |
+| Minor refactoring | ❌ No |
+| Implementation details within service | ❌ No |
+
+---
+
+## ADR Lifecycle
+
+```
+Proposed → Accepted → [Deprecated | Superseded]
+```
+
+| Status | Description |
+|--------|-------------|
+| **Proposed** | Under discussion, not yet approved |
+| **Accepted** | Approved and in effect |
+| **Deprecated** | No longer valid, but kept for history |
+| **Superseded** | Replaced by a newer ADR |
+
+---
+
+## ADR Index
+
+| ADR | Title | Status | Date |
+|-----|-------|--------|------|
+| [ADR-0001](./ADR-0001-example.md) | Example Decision | Proposed | YYYY-MM-DD |
+
+---
+
+## ADR Template
+
+```markdown
+# ADR-NNNN: Title
+
+## Status
+Proposed | Accepted | Deprecated | Superseded by ADR-XXXX
+
+## Date
+YYYY-MM-DD
+
+## Context
+What is the issue motivating this decision?
+
+## Decision
+What change are we proposing/doing?
+
+## Consequences
+
+### Positive
+- What becomes easier?
+
+### Negative
+- What becomes harder?
+
+### Risks
+- What new risks are introduced?
+
+## Alternatives Considered
+What other options were evaluated?
+
+## References
+- Related documentation links
+```
+
+---
+
+## Creating a New ADR
+
+1. Copy the template above
+2. Create file: `ADR-NNNN-short-title.md`
+3. Fill in all sections
+4. Submit for review
+5. Update this README index when accepted
+```
+
+---
+
+### 3. `doc/development/` - Development Documentation
+
+**Purpose:** Contains all developer-focused documentation including local setup guides, development workflows, MVP progress tracking, and implementation assessments.
+
+**README Template:**
+```markdown
+# Development Documentation
+
+This directory contains documentation for developers working on the project.
+
+## Contents
+
+| Document | Purpose |
+|----------|---------|
+| `local-setup.md` | Instructions for setting up local development environment |
+| `dev-mvp-progress.md` | Current MVP implementation progress and milestones |
+| `project-scope.md` | Project boundaries and feature scope definition |
+| `implementation-readiness-assessment.md` | Technical readiness evaluation |
+
+## Quick Start
+
+For new developers, start with:
+1. [Local Setup Guide](./local-setup.md)
+2. [Project Scope](./project-scope.md)
+3. [MVP Progress](./dev-mvp-progress.md)
+
+## Adding Documentation
+
+Place developer-centric documents here:
+- Setup and configuration guides
+- Development workflow documentation
+- Progress tracking and assessments
+- Debugging guides and troubleshooting
+- Refactoring summaries
+
+## Related
+
+- [Architecture Documentation](../architecture/README.md)
+- [Architecture Decisions](../decisions/README.md)
+```
+
+---
+
+### 4. `doc/guidance/` - Technical Guidance
+
+**Purpose:** Stores expert consultations, external guidance requests, and received recommendations. This is for tracking technical advice received from **external sources** such as consultants, architects, senior engineers, or domain experts.
+
+**Important:** AI assistants should **NOT** generate responses to guidance requests. The response documents are created by the user after receiving advice from external experts. AI assistants may help **draft request documents** but must leave response creation to the user.
+
+**README Template:**
+
+~~~markdown
+# Technical Guidance Documents
+
+This folder contains requests for expert guidance and the responses received.
+
+## Naming Convention
+
+    NNN-request-<topic>.md   — Outgoing request for guidance
+    NNN-response-<topic>.md  — Received guidance/response (created by user)
+
+## Index
+
+| # | Topic | Request | Response | Date | Status |
+|---|-------|---------|----------|------|--------|
+| 001 | Example Topic | [Request](./001-request-example.md) | [Response](./001-response-example.md) | YYYY-MM-DD | ✅ Analyzed |
+
+---
+
+## How to Request Guidance
+
+1. Create a new request file: `NNN-request-<topic>.md`
+2. Include:
+   - Context and current decisions
+   - Specific questions
+   - Code examples if relevant
+   - Priority order
+3. Share with consultant/expert (external to this project)
+4. **User** saves response as: `NNN-response-<topic>.md`
+5. Update this README with summary
+
+## Request Template
+
+    # Guidance Request: <Topic>
+
+    ## Context
+    Current situation and background.
+
+    ## Current Approach
+    What we're doing or planning.
+
+    ## Questions
+    1. Specific question 1
+    2. Specific question 2
+
+    ## Constraints
+    - Budget, timeline, team expertise limitations
+
+    ## Priority
+    Which questions are most critical?
+~~~
+
+---
+
+### 5. `doc/ToDo/` - Implementation Tasks
+
+**Purpose:** Contains detailed implementation task documents, feature roadmaps, and work items that require tracking beyond simple issue trackers.
+
+**README Template:**
+```markdown
+# Implementation Tasks (ToDo)
+
+This directory contains detailed implementation task documents and roadmap items.
+
+## Purpose
+
+Use this folder for:
+- Complex implementation plans requiring documentation
+- Feature implementation checklists
+- Multi-phase rollout plans
+- Technical debt tracking documents
+
+## Naming Convention
+
+Use descriptive kebab-case names:
+```
+<category>-<description>.md
+```
+
+Examples:
+- `feature-user-authentication.md`
+- `refactor-database-schema.md`
+- `migration-cloud-provider.md`
+
+## Current Tasks
+
+| Document | Description | Priority | Status |
+|----------|-------------|----------|--------|
+| [example-task.md](./example-task.md) | Example implementation | High | 🟡 In Progress |
+
+## Task Document Template
+
+```markdown
+# Task: <Title>
+
+## Status
+🔴 Not Started | 🟡 In Progress | 🟢 Complete
+
+## Priority
+Critical | High | Medium | Low
+
+## Description
+What needs to be done and why.
+
+## Acceptance Criteria
+- [ ] Criterion 1
+- [ ] Criterion 2
+
+## Implementation Steps
+1. Step 1
+2. Step 2
+
+## Dependencies
+- What must be completed first?
+
+## Notes
+Additional context or considerations.
+```
+
+## Workflow
+
+1. Create task document when starting significant work
+2. Update status as work progresses
+3. Update this README index
+4. Archive or mark complete when done
+```
+
+---
+
+### 6. `doc/vision/` - Product Vision & Ideas
+
+**Purpose:** Captures product ideas, future concepts, innovation proposals, and strategic thinking. A space for creative exploration without immediate implementation commitment.
+
+**README Template:**
+```markdown
+# Product Vision & Ideas
+
+This directory captures innovative ideas, future concepts, and strategic product thinking.
+
+## Purpose
+
+Use this folder for:
+- Product innovation proposals
+- Future feature concepts
+- Market opportunity analysis
+- Strategic technology explorations
+- "What if" scenarios
+
+## Philosophy
+
+Ideas here are exploratory—not commitments. They represent possibilities worth considering and may inspire future development directions.
+
+## Naming Convention
+
+Use descriptive names that capture the essence of the idea:
+```
+<concept-name>.md
+```
+
+## Ideas Index
+
+| Idea | Summary | Potential | Date Added |
+|------|---------|-----------|------------|
+| [example-concept.md](./example-concept.md) | Brief description | High | YYYY-MM-DD |
+
+## Idea Document Template
+
+```markdown
+# Idea: <Concept Name>
+
+## Summary
+One paragraph overview of the concept.
+
+## Problem Statement
+What problem does this solve? What opportunity does it address?
+
+## Proposed Solution
+How would this work at a high level?
+
+## Benefits
+- Benefit 1
+- Benefit 2
+
+## Challenges
+- Challenge 1
+- Challenge 2
+
+## Market Context
+Relevant market trends, competitor activity, or industry shifts.
+
+## Next Steps (if pursued)
+What would be needed to explore this further?
+
+## References
+- Related research, articles, or inspirations
+```
+
+## Contributing Ideas
+
+Everyone is encouraged to add ideas:
+1. Create a new markdown file with descriptive name
+2. Use the template above
+3. Add entry to the Ideas Index
+4. Share with team for discussion
+```
+
+---
+
+## Enforcement Rules
+
+### For AI Assistants
+
+When working on any project:
+
+1. **Check for documentation structure** at the start of significant tasks
+2. **Create missing directories** if they don't exist
+3. **Create README files** using templates above if missing
+4. **Place documentation appropriately:**
+   - System design → `doc/architecture/`
+   - Major decisions → `doc/decisions/` (create ADR)
+   - Developer guides → `doc/development/`
+   - External advice → `doc/guidance/`
+   - Task tracking → `doc/ToDo/`
+   - Future ideas → `doc/vision/`
+
+### Documentation Standards
+
+- Use **Markdown** for all documentation
+- Include **tables** for structured information
+- Add **links** to related documents
+- Keep documents **up to date** when making changes
+- Use **consistent naming conventions**
+
+---
+
+## Project Configuration
+
+### Python Projects
+- Expect `.venv` in project root
+- Always activate venv before running Python code: `source .venv/bin/activate`
+
+### Docker Projects
+- Check for `builder.dockerfile` in project root
+- If present, use `builder.sh` for build commands
+
+### General
+- Place all documentation in `doc/` folder
+- Create folders if missing
