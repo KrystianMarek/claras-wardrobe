@@ -44,23 +44,41 @@ Create a precise 3D model of a custom alcove wardrobe that can be sent to a fabr
 
 ---
 
-### Stage 2: Wardrobe Carcass (External Shell) ⏳ NEXT
+### Stage 2: Wardrobe Carcass (External Shell) ✅ COMPLETE
 **Objective:** Build the main structural frame of the wardrobe.
 
-- [ ] **2.1** Create wardrobe plinth (12 cm high, flush with front)
-- [ ] **2.2** Model left side panel (20 mm thick external shell)
-- [ ] **2.3** Model center divider between left/right sections (20 mm thick)
-- [ ] **2.4** Model right side panel with intrusion cutout
-- [ ] **2.5** Model bottom panel (above plinth)
-- [ ] **2.6** Model left section top panel (at 220 cm)
-- [ ] **2.7** Model right section top panel (at 249 cm, ceiling height)
-- [ ] **2.8** Verify fit within niche (clearances)
+- [x] **2.1** Create wardrobe plinth (12 cm high, L-shaped for intrusion)
+- [x] **2.2** Model left side panel (20 mm thick, 208 cm high)
+- [x] **2.3** Model center divider between left/right sections (20 mm thick, 237 cm high)
+- [x] **2.4** Model right side panel with intrusion cutout (36.5 cm depth)
+- [x] **2.5** Model bottom panels (above plinth) - L-shaped for intrusion
+- [x] **2.6** Model left section top panel (at 220 cm)
+- [x] **2.7** Model right section top panels (at 249 cm) - L-shaped for intrusion
+- [x] **2.8** Verify fit within niche (clearances)
 
-**Deliverable:** Complete external carcass structure.
+**Deliverable:** ✅ Carcass structure optimized for manufacturing.
+
+**Expert Guidance Applied (from #001):**
+- ✅ **Panel divisions resolved:** H2/H3 and H5/H6 joined into single L-shaped panels
+- ✅ **Manufacturing approach:** Single panels with CNC-cut notches (+2-5mm tolerance)
+- ✅ **Assembly sequence:** Plinth-first modular approach recommended
+- ✅ **Joinery approach:** Butt joints + screws + glue (modern standard)
+- 📋 **Material nesting:** To be handled by fabricator
+
+**Visual Identification:**
+- ✅ Color-coded all panels (Brown=Plinth, Blue=Vertical, Green=Bottom, Orange=Top)
+- ✅ Numbered labels (P1-P2, V1-V3, H1-H2, H4-H5)
+- ✅ Panel identification document created
+
+**Objects Created (in `Wardrobe_Carcass` collection): 9 panels**
+- `Plinth_Wardrobe_Main` (182×49×12 cm), `Plinth_Wardrobe_Right` (17×36.5×12 cm)
+- `Panel_Left_Side` (2×49×208 cm), `Panel_Center_Divider` (2×49×237 cm), `Panel_Right_Side` (2×36.5×237 cm)
+- `Panel_Bottom_Left` (113×49×2 cm), **`Panel_Bottom_Right` (80×49×2 cm L-shaped)** ✨
+- `Panel_Top_Left` (113×49×2 cm), **`Panel_Top_Right` (80×49×2 cm L-shaped)** ✨
 
 ---
 
-### Stage 3: Left Section Components (Wardrobe)
+### Stage 3: Left Section Components (Wardrobe) ⏳ READY
 **Objective:** Add all internal components for the wardrobe section.
 
 #### 3A: Bottom Drawers (0-40 cm)
@@ -194,6 +212,7 @@ Create a precise 3D model of a custom alcove wardrobe that can be sent to a fabr
 | Date | Stage | Status | Notes |
 |------|-------|--------|-------|
 | 2026-01-11 | Stage 1 | ✅ Complete | Niche model with rectangular shape, intrusion cutout verified |
+| 2026-01-11 | Stage 2 | ✅ Complete | Expert guidance received & applied: 9 panels, L-shaped H2/H5 |
 
 ---
 
