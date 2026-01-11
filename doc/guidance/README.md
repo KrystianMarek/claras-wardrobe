@@ -14,6 +14,7 @@ NNN-response-<topic>.md  — Received guidance/response (created by user)
 | # | Topic | Request | Response | Date | Status |
 |---|-------|---------|----------|------|--------|
 | 001 | Manufacturing & Assembly Optimization | [Request](./001-request-manufacturing-optimization.md) | [Response](./001-response-manufacturing-optimization.md) | 2026-01-11 | ✅ Analyzed & Applied |
+| 002 | Interactive Door/Drawer Animations | [Request](./002-request-interactive-animations.md) | [Response](./002-response-interactive-animations.md) | 2026-01-11 | ✅ Implemented |
 
 ---
 

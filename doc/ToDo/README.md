@@ -27,6 +27,7 @@ Examples:
 | Document | Description | Priority | Status |
 |----------|-------------|----------|--------|
 | [feature-wardrobe-3d-model.md](./feature-wardrobe-3d-model.md) | Create 3D model of alcove wardrobe for fabrication | High | 🟡 In Progress |
+| [rebuild-wardrobe-internal-divider.md](./rebuild-wardrobe-internal-divider.md) | Add V4 divider, split drawers 2→4, adjust doors/rod | High | 🟢 Complete |
 
 ## Task Document Template
 

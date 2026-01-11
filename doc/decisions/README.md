@@ -51,7 +51,7 @@ Proposed → Accepted → [Deprecated | Superseded]
 
 | ADR | Title | Status | Date |
 |-----|-------|--------|------|
-| | | | |
+| [ADR-0002](./ADR-0002-wardrobe-section-enlargement.md) | Wardrobe Section Width and Height Enlargement | Accepted | 2026-01-11 |
 
 ---
 

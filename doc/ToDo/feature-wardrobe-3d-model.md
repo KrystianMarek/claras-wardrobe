@@ -78,53 +78,63 @@ Create a precise 3D model of a custom alcove wardrobe that can be sent to a fabr
 
 ---
 
-### Stage 3: Left Section Components (Wardrobe) ⏳ READY
+### Stage 3: Left Section Components (Wardrobe) ✅ COMPLETE
 **Objective:** Add all internal components for the wardrobe section.
 
-#### 3A: Bottom Drawers (0-40 cm)
-- [ ] **3.1** Model drawer housing/frame
-- [ ] **3.2** Create drawer 1 (20 cm high) with 5 mm clearance for slides
-- [ ] **3.3** Create drawer 2 (20 cm high) with 5 mm clearance for slides
-- [ ] **3.4** Add drawer fronts (white, round handles)
+#### 3A: Bottom Drawers (14-54 cm)
+- [x] **3.1** Model drawer boxes (112×44×18 cm, 5mm clearance)
+- [x] **3.2** Create drawer 1 (14-34 cm)
+- [x] **3.3** Create drawer 2 (34-54 cm)
+- [x] **3.4** Add drawer fronts (113×20 cm, white)
 
-#### 3B: Wardrobe Compartment (40-180 cm)
-- [ ] **3.5** Model compartment dividers if needed
-- [ ] **3.6** Add hanging rod (~107 cm, accounting for shell thickness)
-- [ ] **3.7** Create left door (hinged, opens left)
-- [ ] **3.8** Create right door (hinged, opens right)
-- [ ] **3.9** Add door handles (round, white)
-- [ ] **3.10** Add internal shelves below hanging rod (optional/adjustable)
+#### 3B: Wardrobe Compartment (54-180 cm)
+- [x] **3.5** Internal shelf at 100 cm (adjustable)
+- [x] **3.6** Add hanging rod (109 cm long, 3 cm diameter at 160 cm height)
+- [x] **3.7** Create left door (56.5×126 cm, hinged left)
+- [x] **3.8** Create right door (56.5×126 cm, hinged right)
+- [ ] **3.9** Add door handles (round, white) - *Pending*
+- [x] **3.10** Internal shelf below rod (113×49 cm at 100 cm)
 
 #### 3C: AV Equipment Shelves (180-220 cm)
-- [ ] **3.11** Model sound bar shelf (min 100 cm wide for TCL TS8111)
-- [ ] **3.12** Model projector shelf (min 40 cm wide × 30 cm deep × 35 cm height)
-- [ ] **3.13** Add cable management channel (left side, floor to AV shelf)
-- [ ] **3.14** Add cable entry hole at bottom-left
-- [ ] **3.15** Add cable exit hole at sound bar shelf level
+- [x] **3.11** Sound bar shelf (113×49 cm at 180 cm - fits TCL TS8111 100cm ✓)
+- [x] **3.12** Projector shelf (113×49 cm at 200 cm - fits 40×30cm projector ✓)
+- [x] **3.13** Cable management channel (5×3×168 cm vertical routing)
+- [x] **3.14-15** Cable channel routes from 12 cm (bottom) to 180 cm (soundbar)
 
 #### 3D: Top Storage (220-249 cm)
-- [ ] **3.16** Add open shelves for storage boxes
+- [x] **3.16** Top storage shelf (113×49 cm at 234.5 cm - creates two 14.5cm bays)
 
-**Deliverable:** Complete left section with all functional components.
+**Deliverable:** ✅ Complete left section with 15 functional components.
+
+**Objects Created (in `Wardrobe_Left` collection):**
+- 2× Drawer boxes, 2× Drawer fronts
+- 2× Wardrobe doors (left/right opening)
+- 1× Hanging rod (chrome)
+- 4× Shelves (internal, soundbar, projector, top storage)
+- 1× Cable management channel
 
 ---
 
-### Stage 4: Right Section Components (Bookshelf)
+### Stage 4: Right Section Components (Bookshelf) ✅ COMPLETE
 **Objective:** Add all components for the bookshelf section.
 
-#### 4A: Bottom Drawers (0-40 cm)
-- [ ] **4.1** Model drawer housing/frame (account for intrusion area)
-- [ ] **4.2** Create drawer 1 (20 cm high)
-- [ ] **4.3** Create drawer 2 (20 cm high)
-- [ ] **4.4** Add drawer fronts (white, round handles)
+#### 4A: Bottom Drawers (14-54 cm)
+- [x] **4.1** Drawer 1 box (81×44×18 cm, purple)
+- [x] **4.2** Drawer 2 box (81×44×18 cm, purple)
+- [x] **4.3** Drawer fronts (82×20 cm, white, 5mm clearance)
 
-#### 4B: Open Bookshelves (40-249 cm)
-- [ ] **4.5** Add adjustable shelf supports/holes
-- [ ] **4.6** Create shelves (10 mm thick internal elements)
-- [ ] **4.7** Space shelves every 30-40 cm
-- [ ] **4.8** Ensure shelves account for reduced depth at intrusion (36.5 cm vs 49 cm)
+#### 4B: Open Bookshelves (54-249 cm)
+- [x] **4.5** 6 shelves at: 54, 90, 125, 160, 195, 230 cm
+- [x] **4.6** Each shelf: 82×49×1 cm (10mm thick, wood)
+- [x] **4.7** Bay heights: ~35 cm each (standard book height)
+- [x] **4.8** Full depth shelves (intrusion only affects carcass back)
 
-**Deliverable:** Complete right section with all shelving.
+**Deliverable:** ✅ Complete right section with 10 objects.
+
+**Objects in `Wardrobe_Right`:**
+- Drawer_R1_Box, Drawer_R1_Front (D3)
+- Drawer_R2_Box, Drawer_R2_Front (D4)
+- Shelf_R_Book_01-06 (B1-B6 bays)
 
 ---
 
@@ -213,6 +223,8 @@ Create a precise 3D model of a custom alcove wardrobe that can be sent to a fabr
 |------|-------|--------|-------|
 | 2026-01-11 | Stage 1 | ✅ Complete | Niche model with rectangular shape, intrusion cutout verified |
 | 2026-01-11 | Stage 2 | ✅ Complete | Expert guidance received & applied: 9 panels, L-shaped H2/H5 |
+| 2026-01-11 | Stage 3 | ✅ Complete | Left section: 2 drawers, 2 doors, rod, 4 shelves, cable mgmt |
+| 2026-01-11 | Stage 4 | ✅ Complete | Right section: 2 drawers, 6 bookshelves (10 objects) |
 
 ---
 
