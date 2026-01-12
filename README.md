@@ -51,8 +51,9 @@ szafa_klary/
 ## Tech Stack
 
 - **Blender 4.x** + Python API
-- **Cursor IDE** with MCP Blender integration
-- **Claude** as AI pair programmer
+- **[Blender MCP](https://github.com/ahujasid/blender-mcp)** - Model Context Protocol integration for Blender
+- **Claude 4.5 (Sonnet)** as AI pair programmer
+- **Cursor IDE** with MCP integration
 
 ---
 
